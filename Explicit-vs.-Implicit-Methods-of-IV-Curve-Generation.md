@@ -19,10 +19,12 @@ Let's compare the execution time between the explicit method derived by [J.W. Bi
 |4	|2002	|213 µs ± 1.45 µs per loop	|261 ms ± 618 µs per loop	|1225x|
 
 ## Errors from implicit method in forward bias
-![forward bias implicit errors](https://imgur.com/9yupYjp)
+[Imgur](https://i.imgur.com/9yupYjp.png)
+![forward bias implicit errors](https://imgur.com/9yupYjp.png)
 
 ## Errors from implicit method in reverse bias
-![reverse bias implicit errors](https://imgur.com/VPRkKYq)
+[Imgur](https://i.imgur.com/VPRkKYq.png)
+![reverse bias implicit errors](https://imgur.com/VPRkKYq.png)
 
 ## Test Code
 ```python
