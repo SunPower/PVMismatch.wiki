@@ -3,7 +3,7 @@ Let's compare the execution time between the explicit method derived by [J.W. Bi
 
 ## Discussion
 * Explicit is 2 to 3 orders of magnitude faster than implicit
-* Speedup factor increases as the number of calculation points increases assuming that explicit method uses SIMD via SSE(**)
+* Speedup factor increases as the number of calculation points increases assuming that explicit method uses SIMD via SSE
 * Implicit introduces errors, since it quits iterating when it’s either the Newton step or the norm of residuals reaches TOL. The errors ...
     - ... are smallest near Vcell = 0, the
     - ... are very small, on the order of 0.1 micro-amps in forward bias (I)
@@ -25,6 +25,11 @@ Let's compare the execution time between the explicit method derived by [J.W. Bi
 ## Errors from implicit method in reverse bias
 [Imgur](https://i.imgur.com/VPRkKYq.png)
 ![reverse bias implicit errors](https://imgur.com/VPRkKYq.png)
+
+## Notes
+* Probably won’t big differences between difference BLAS’s, ie: OpenBLAS will perform as well as Intel MKL. BLAS is used to vectorize calculations and also for the `hybrd` non-linear solver in minpack.
+* Python NumPy automatically uses BLAS with some sort of SIMD depending on BLAS and chipset, but there will still be an improvement in speed even without SIMD, because the explicit method doesn’t have do repeat iterations at each calculation point, and it doesn’t ever have to calculate any Jacobians (read: derivatives), so the total number of flops per calculation point are many times smaller.
+
 
 ## Test Code
 ```python
