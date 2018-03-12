@@ -48,4 +48,7 @@ Commit your changes to the master branch and push them to the upstream repo on G
     PVMismatch $ git push upstream master
 
 # Python Hosted Documentation
-Unfortunately the [Python hosted documentation has been deprecated](https://github.com/pypa/pypi-legacy/issues/672) in favor of [readthedocs](http://rtfd.org). The last PVMismatch documentation uploaded to PyPI was version 3.0rc1 (Kenya Ketchup.
+Unfortunately the [Python hosted documentation has been deprecated](https://github.com/pypa/pypi-legacy/issues/672) in favor of [readthedocs](http://rtfd.org). The last PVMismatch documentation uploaded to PyPI was [version 3.0rc1 (Kenya Ketchup)](http://pythonhosted.org/pvmismatch/) which should probably be destroyed if new documentation is uploaded to GitHub Pages.
+
+# Read the Docs
+As an alternative or in addition to GitHub Pages, consider uploading documentation to Read the Docs. Add information here documenting the procedures for future maintainers.
