@@ -1,4 +1,4 @@
-# Excution Time
+# Execution Time
 Let's compare the execution time between the explicit method derived by [J.W. Bishop in 1988 (Solar Cells, Vol 25, pp73-89)](https://doi.org/10.1016/0379-6787(88)90059-2) and a general implicit method for generating an I-V curve.
 
 ## Discussion
