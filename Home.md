@@ -20,8 +20,8 @@ Here are some presentations that mention PVMismatch.
 The most pressing items on the PVMismatch roadmap are as follows:
 
 1. Integration with PVLIB-Python. The key to this will be creating an abstract `PVcell` so that backend can be set by the user. This would allow the PVLIB-Python 5-parameter model to be used instead of the current 2-cell model already in PVMismatch.
-2. Fixing bugs and adding features. There are [a few bugs and many feature requests](../../issues) in PVMismatch that aren't blockers, just a PITA.
-3. Even more speed improvements. There were massive speed improvements in [v0.3.1](../../releases/tag/v3.1.1) thanks to [@bmeyers](../../../../bmeyers). But we can do even more, see [#86](../issues/86) and [#60](../issues/60).
+2. Fixing bugs and adding features. There are [a few bugs and many feature requests](../issues) in PVMismatch that aren't blockers, just a PITA.
+3. Even more speed improvements. There were massive speed improvements in [v0.3.1](../releases/tag/v3.1.1) thanks to [@bmeyers](../../../../bmeyers). But we can do even more, see [#86](../issues/86) and [#60](../issues/60).
 
 # Tips and Tricks
 The following tips may help you avoid any known issues and eek out some more performance.
