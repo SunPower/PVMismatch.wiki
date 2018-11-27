@@ -27,4 +27,3 @@ The most pressing items on the PVMismatch roadmap are as follows:
 The following tips may help you avoid any known issues and eek out some more performance.
 
 1. Create a new `pvsys = pvsystem.PVsystem()` to set all cells to a new ambient irradiance instead of `pvsys.setSuns()`. As system size grows, `setSuns()` is slower and slower, but creating a new system is always about 0.5[s] thanks to cheap copies.
-2. what?
