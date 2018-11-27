@@ -3,7 +3,7 @@ Welcome to the PVMismatch wiki!
 Please use these pages to engage in discussion about PVMismatch.
 
 # Talks
-Here are some presentations that mention PVMismatch.
+Here are some presentations that use PVMismatch.
 
 1. [*A Fast Parameterized Model for Predicting PV System Performance under Partial Shade Conditions*](https://www.researchgate.net/publication/304040339_A_Fast_Parameterized_Model_for_Predicting_PV_System_Performance_under_Partial_Shade_Conditions) by Bennet Meyers at 2016 IEEE 43rd PVSC in Portland, Oregon
 
