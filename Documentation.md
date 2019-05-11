@@ -12,6 +12,14 @@ Generate content using [ReStructured Text, _aka_: `rst`, markup language](http:/
 ## Configuration
 Sphinx uses [`conf.py`](../blob/master/pvmismatch/docs/conf.py) to handle all configuration options. Read the Sphinx docs [quickstart on basic configuration](http://www.sphinx-doc.org/en/master/usage/quickstart.html#basic-configuration) for more info.
 
+## Steps before docs generation
+Tag a new release and name it in GitHub
+
+Change the name of the release in `__init__.py` under PVMismatch/pvmismatch
+
+Note that version is automatically pulled from GitHub - last tagged release
+
+
 ## Generation
 Build html documentation in a BaSH terminal or in a Windows CMD terminal using the [`Makefile` in the package level docs folder](/blob/master/pvmismatch/docs/Makefile) or the [`make.bat` batch script](../blob/master/pvmismatch/docs/make.bat):
 
