@@ -15,7 +15,9 @@ Here are some presentations that use PVMismatch.
 
 5. [*A Simplified Method to Approximation Bifacial System Mismatch Losses*](http://bifipv-workshop.com/fileadmin/images/bifi/denver/presentations/5__Bailey-_simplified_method_to_approximate_mismatch_losses_bifiPV2018.pdf) by Ronda Bailey at [NREL 2018 bifiPV 2018 workshop in Denver](http://bifipv-workshop.com/index.php?id=denver-2018-start)
 
-6. [*The subtle art of bifacial perfromance modeling for fixed and tracking systems*](https://pvpmc.sandia.gov/download/7213/) at 2019 PV Systems Symposium (PVPMC)- by Silvana Ayala (NREL) 
+6. [*The subtle art of bifacial perfromance modeling for fixed and tracking systems*](https://pvpmc.sandia.gov/download/7213/) at 2019 PV Systems Symposium (PVPMC 12th)- by Silvana Ayala (NREL) 
+
+7. [*Performance modeling of MLPEs*](https://pvpmc.sandia.gov/download/7179/) at 2019 PV systems symposium (PVPMC 12th) - by Chetan Chaudhari (SunPower)
 
 # Roadmap
 The most pressing items on the PVMismatch roadmap are as follows:
